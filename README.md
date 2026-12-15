@@ -1,9 +1,10 @@
-<h1 align="center">Naveen Singh</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/piyusdev2006/piyusdev2006/main/naveen-singh-banner.png" width="100%" alt="Naveen Singh — Backend &amp; Full-Stack Development">
+</p>
 
 <p align="center">
-  <strong>Backend &amp; Full-Stack Developer</strong><br>
-  B.Tech in Computer Science &amp; Engineering · AKTU · Class of 2027<br>
-  Open to software engineering internships and 2027 graduate roles
+  <strong>Open to software engineering internships and 2027 graduate roles</strong><br>
+  B.Tech in Computer Science &amp; Engineering · AKTU · Class of 2027
 </p>
 
 <p align="center">
@@ -18,9 +19,8 @@ I build REST APIs with **Spring Boot (Java)** and **Node.js**, then connect them
 
 | Project | What I built |
 | --- | --- |
-| **[Smart Logistics Engine](https://github.com/piyusdev2006/smart-logistics-engine)**<br>C++17 · Raylib | A route planner and [cargo optimizer](https://github.com/piyusdev2006/smart-logistics-engine/blob/main/CargoOptimizerDP.hpp) that selects the highest-value orders a truck can carry within its weight limit. |
-| **[DevTinder](https://github.com/piyusdev2006/devTinder)**<br>Node.js · Express · MongoDB | A developer networking API with JWT authentication. Its [request handler](https://github.com/piyusdev2006/devTinder/blob/main/src/routes/connectionRequest.routes.js) checks for an existing connection request in either direction before creating one. |
 | **[CodeFolio](https://github.com/piyusdev2006/CodeFolio)**<br>React · Tiptap · Appwrite | A publishing platform with a rich-text editor and [keyboard search](https://github.com/piyusdev2006/CodeFolio/blob/main/src/components/SearchModal.jsx). Readers can filter articles by title, navigate with the arrow keys and press Enter to open a result. |
+| **[Smart Logistics Engine](https://github.com/piyusdev2006/smart-logistics-engine)**<br>C++17 · Raylib | A route planner and [cargo optimizer](https://github.com/piyusdev2006/smart-logistics-engine/blob/main/CargoOptimizerDP.hpp) that selects the highest-value orders a truck can carry within its weight limit. |
 
 > **Inside the cargo optimizer**  
 > For 22 orders, both algorithms found the same optimal cargo value. Across 31 local runs, median runtime fell from **3,905 µs** with brute-force recursion to **6 µs** with dynamic programming.
