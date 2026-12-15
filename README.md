@@ -106,7 +106,13 @@
 
 ---
 
-### 📊 LeetCode Stats
+### 📊 Coding Profiles
+
+<p align="center">
+  <strong>778+ problems solved across both platforms</strong><br>
+  <a href="https://leetcode.com/u/Navi_2006/">LeetCode · 528</a> &nbsp;|&nbsp;
+  <a href="https://www.geeksforgeeks.org/profile/codewithpiyus">GeeksforGeeks · 250+</a>
+</p>
 
 <p align="center">
   <a href="https://leetcode.com/Navi_2006/" target="_blank">
